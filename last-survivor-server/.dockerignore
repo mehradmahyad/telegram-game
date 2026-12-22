@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data.json
+*.tmp
+test_server.py
+PROTOCOL.md
+README.md

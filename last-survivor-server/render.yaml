@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: last-survivor-server
+    runtime: docker
+    plan: free
+    healthCheckPath: /
